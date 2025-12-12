@@ -1,0 +1,1 @@
+команды для запуска: uv venv; source .venv/bin/activate; uv pip install django python-dotenv; python manage.py migrate; python manage.py runserver
